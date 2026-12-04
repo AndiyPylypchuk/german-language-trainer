@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#172b4d" />
+    <title>WortWerk — тренажер німецької</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./">
+        <span class="brand-mark">W</span>
+        <span>
+          <strong>WortWerk</strong>
+          <small>Німецька через контекст</small>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <span id="progressSummary" class="progress-summary">0% прогресу</span>
+        <button id="resetProgress" class="button button-ghost" type="button">Скинути прогрес</button>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section id="startScreen" class="screen">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">PERSONAL LANGUAGE LAB</p>
+            <h1>Вчи слова так,<br /><em>як вони живуть у мові.</em></h1>
+            <p class="hero-lead">
+              Короткі серії до 10 слів, п'ять прикладів на слово та граматика,
+              яка запам'ятовується через реальні речення.
+            </p>
+            <div class="hero-actions">
+              <button id="startLatest" class="button button-primary" type="button">Продовжити навчання <span>→</span></button>
+              <button id="showSets" class="button button-secondary" type="button">Обрати набір</button>
+            </div>
+          </div>
+          <div class="hero-card">
+            <span class="card-label">СЬОГОДНІ</span>
+            <div class="hero-stat"><strong id="learnedCount">0</strong><span>з <span id="totalCount">10</span> слів<br />опрацьовано</span></div>
+            <div class="mini-progress"><span id="heroProgress"></span></div>
+            <p id="lastActivity">Почни з першої серії.</p>
+          </div>
+        </div>
+
+        <div id="setPicker" class="set-picker hidden">
+          <div class="section-heading">
+            <div><p class="eyebrow">НАВЧАЛЬНІ НАБОРИ</p><h2>Обери свій маршрут</h2></div>
+          <div class="content-actions">
+            <button id="uploadSetButton" class="button button-secondary" type="button">+ Додати JSON</button>
+            <input id="setFileInput" type="file" accept=".json,application/json" hidden />
+          </div>
+        </div>
+        <p id="setStatus" class="set-status" role="status"></p>
+        <div id="setList" class="set-list"></div>
+        </div>
+
+        <div class="principles">
+          <article><span>01</span><h3>Контекст</h3><p>Кожне слово зустрічається у різних життєвих ситуаціях.</p></article>
+          <article><span>02</span><h3>Граматика</h3><p>Часи та конструкції засвоюються всередині речень.</p></article>
+          <article><span>03</span><h3>Ритм</h3><p>Одна серія — максимум 10 слів і 10–15 хвилин практики.</p></article>
+        </div>
+      </section>
+
+      <section id="lessonScreen" class="screen hidden">
+        <div class="lesson-header">
+          <button id="backHome" class="back-link" type="button">← Усі набори</button>
+          <div class="lesson-meta">
+            <span id="lessonSetLabel"></span>
+            <span id="lessonCounter"></span>
+          </div>
+          <div class="lesson-progress"><span id="lessonProgress"></span></div>
+        </div>
+        <div id="lessonContent"></div>
+        <div class="lesson-navigation">
+          <button id="previousWord" class="button button-secondary" type="button">← Назад</button>
+          <button id="nextWord" class="button button-primary" type="button">Наступне слово <span>→</span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>WortWerk</span><span>Локальний MVP · прогрес зберігається на цьому пристрої</span></footer>
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
