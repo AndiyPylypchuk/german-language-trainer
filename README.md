@@ -116,5 +116,10 @@ publish directory — `site`.
 демо-набір захищений. JSON перевіряється перед збереженням: потрібні стабільні
 IDs, щонайменше 5 прикладів на слово та не більше 10 слів у серії.
 
+Для генерації нових наборів через ChatGPT, Claude або іншу AI використовуйте
+[`AI-CONTENT-GENERATION-INSTRUCTIONS.md`](./AI-CONTENT-GENERATION-INSTRUCTIONS.md).
+Достатньо змінити `topic`, `level` і `context`; інструкція вимагає повернути
+готовий JSON без додаткового тексту.
+
 У `.github/workflows/deploy-pages.yml` вже підготовлений deploy без build step:
 після push у `main` GitHub Actions опублікує каталог `site/` через GitHub Pages.
