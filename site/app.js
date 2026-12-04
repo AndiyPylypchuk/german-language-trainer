@@ -140,9 +140,9 @@ async function importSet(file) {
 }
 
 async function init() {
-  const builtInSet = window.WORTWERK_DATA || await fetch(DATA_URL).then((response) => response.json());
-  state.catalog = [builtInSet, ...state.customSets];
-  state.data = builtInSet;
+  const builtInSets = window.WORTWERK_DATASETS || [window.WORTWERK_DATA || await fetch(DATA_URL).then((response) => response.json())];
+  state.catalog = [...builtInSets, ...state.customSets];
+  state.data = builtInSets[0];
   updateHomeStats(); renderSetList();
   $("#startLatest").addEventListener("click", () => startSet(state.catalog[0].id));
   $("#showSets").addEventListener("click", () => $("#setPicker").classList.toggle("hidden"));
