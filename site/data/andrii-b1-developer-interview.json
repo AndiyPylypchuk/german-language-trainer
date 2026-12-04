@@ -1,0 +1,231 @@
+{
+  "schemaVersion": "1.0",
+  "id": "andrii-b1-developer-interview",
+  "title": "Andrii · B1 Bewerbungsgespräch als Entwickler",
+  "description": "Практична лексика для співбесіди на позицію Software Developer: досвід, проєкти, відповідальність і командна робота.",
+  "language": "de",
+  "uiLanguage": "uk",
+  "level": "B1",
+  "audience": "adult",
+  "theme": "developer-interview",
+  "author": "WortWerk",
+  "lessons": [
+    {
+      "id": "developer-interview-01",
+      "title": "Про досвід і сильні сторони",
+      "description": "Слова та конструкції для відповідей про професійний досвід на співбесіді.",
+      "items": [
+        {
+          "id": "die-erfahrung",
+          "word": "die Erfahrung",
+          "partOfSpeech": "Nomen · feminin",
+          "translation": "досвід",
+          "pronunciation": "ɛɐ̯ˈfaːʁʊŋ",
+          "grammar": {
+            "title": "Erfahrung mit + Dativ",
+            "explanation": "Після Erfahrung mit вживається Dativ: Erfahrung mit C#, mit Azure або mit verteilten Systemen.",
+            "examples": [
+              { "de": "Ich habe langjährige Erfahrung mit C# und .NET.", "uk": "Я маю багаторічний досвід роботи з C# і .NET." },
+              { "de": "Meine Erfahrung mit Azure hilft mir in dieser Rolle.", "uk": "Мій досвід роботи з Azure допомагає мені в цій ролі." }
+            ]
+          },
+          "examples": [
+            { "de": "Ich habe mehr als zehn Jahre Erfahrung in der Softwareentwicklung.", "uk": "Я маю понад десять років досвіду в розробці програмного забезпечення." },
+            { "de": "Besonders viel Erfahrung habe ich mit Backend-Systemen.", "uk": "Найбільше досвіду я маю з backend-системами." },
+            { "de": "Diese Erfahrung habe ich in verschiedenen Projekten gesammelt.", "uk": "Я здобув цей досвід у різних проєктах." },
+            { "de": "Meine berufliche Erfahrung passt gut zu dieser Stelle.", "uk": "Мій професійний досвід добре відповідає цій посаді." },
+            { "de": "Durch meine Erfahrung kann ich Probleme früh erkennen.", "uk": "Завдяки своєму досвіду я можу рано помічати проблеми." }
+          ],
+          "forms": { "singular": "die Erfahrung", "plural": "die Erfahrungen" },
+          "tags": ["interview", "career", "noun", "prepositions"]
+        },
+        {
+          "id": "entwickeln",
+          "word": "entwickeln",
+          "partOfSpeech": "Verb",
+          "translation": "розробляти; розвивати",
+          "pronunciation": "ɛntˈvɪkl̩n",
+          "grammar": {
+            "title": "Відокремлювані конструкції з entwickeln",
+            "explanation": "У професійному контексті entwickeln часто вживається з ein System, eine Lösung або eine Funktion. У пасиві: wird entwickelt.",
+            "examples": [
+              { "de": "Die neue Funktion wird von unserem Team entwickelt.", "uk": "Нову функцію розробляє наша команда." }
+            ]
+          },
+          "examples": [
+            { "de": "Ich entwickle Backend-Anwendungen mit .NET.", "uk": "Я розробляю backend-застосунки на .NET." },
+            { "de": "Wir entwickeln eine skalierbare Lösung für den Kunden.", "uk": "Ми розробляємо масштабоване рішення для клієнта." },
+            { "de": "In meinem letzten Projekt habe ich eine REST-API entwickelt.", "uk": "У моєму останньому проєкті я розробив REST API." },
+            { "de": "Ich möchte mich in Richtung Cloud-Entwicklung weiterentwickeln.", "uk": "Я хочу розвиватися в напрямку cloud-розробки." },
+            { "de": "Gute Software wird gemeinsam mit dem Team entwickelt.", "uk": "Хороше програмне забезпечення розробляється разом із командою." }
+          ],
+          "forms": { "present": "entwickelt", "past": "entwickelte", "perfect": "hat entwickelt", "noun": "die Entwicklung" },
+          "tags": ["interview", "backend", "passive-voice"]
+        },
+        {
+          "id": "die-verantwortung",
+          "word": "die Verantwortung",
+          "partOfSpeech": "Nomen · feminin",
+          "translation": "відповідальність",
+          "pronunciation": "fɛɐ̯ˈʔantvɔʁtʊŋ",
+          "grammar": {
+            "title": "Verantwortung für + Akkusativ",
+            "explanation": "Конструкція Verantwortung für описує сферу відповідальності: Verantwortung für ein Team, ein Projekt або eine Funktion.",
+            "examples": [
+              { "de": "Ich war für die technische Umsetzung verantwortlich.", "uk": "Я відповідав за технічну реалізацію." }
+            ]
+          },
+          "examples": [
+            { "de": "In meiner letzten Position hatte ich Verantwortung für mehrere Services.", "uk": "На моїй останній посаді я відповідав за кілька сервісів." },
+            { "de": "Ich übernehme gerne Verantwortung für meine Aufgaben.", "uk": "Я охоче беру відповідальність за свої завдання." },
+            { "de": "Die Verantwortung für die Architektur lag bei mir.", "uk": "Відповідальність за архітектуру була на мені." },
+            { "de": "Wir haben die Verantwortung im Team klar verteilt.", "uk": "Ми чітко розподілили відповідальність у команді." },
+            { "de": "Mehr Verantwortung ist für mich eine gute Entwicklungsmöglichkeit.", "uk": "Більша відповідальність — це для мене хороша можливість розвитку." }
+          ],
+          "forms": { "singular": "die Verantwortung", "plural": "die Verantwortungen" },
+          "tags": ["interview", "leadership", "noun", "prepositions"]
+        },
+        {
+          "id": "die-herausforderung",
+          "word": "die Herausforderung",
+          "partOfSpeech": "Nomen · feminin",
+          "translation": "виклик; складне завдання",
+          "pronunciation": "hɛˈʁaʊ̯sfɔʁdəʁʊŋ",
+          "grammar": {
+            "title": "Herausforderung für + Akkusativ",
+            "explanation": "Herausforderung für описує, для кого або чого завдання є складним. Часто вживається з sein, annehmen та lösen.",
+            "examples": [
+              { "de": "Die Migration war eine große Herausforderung für das Team.", "uk": "Міграція була великим викликом для команди." }
+            ]
+          },
+          "examples": [
+            { "de": "Eine komplexe Aufgabe sehe ich als interessante Herausforderung.", "uk": "Складне завдання я сприймаю як цікавий виклик." },
+            { "de": "Die größte Herausforderung war die Verbesserung der Performance.", "uk": "Найбільшим викликом було покращення продуктивності." },
+            { "de": "Wir haben diese Herausforderung gemeinsam gelöst.", "uk": "Ми разом вирішили цей виклик." },
+            { "de": "Ich nehme neue technische Herausforderungen gerne an.", "uk": "Я охоче приймаю нові технічні виклики." },
+            { "de": "Bei Herausforderungen bleibe ich ruhig und arbeite Schritt für Schritt.", "uk": "Під час складних ситуацій я залишаюся спокійним і працюю крок за кроком." }
+          ],
+          "forms": { "singular": "die Herausforderung", "plural": "die Herausforderungen" },
+          "tags": ["interview", "problem-solving", "noun"]
+        },
+        {
+          "id": "loesen",
+          "word": "lösen",
+          "partOfSpeech": "Verb",
+          "translation": "вирішувати; розв'язувати",
+          "pronunciation": "ˈløːzn̩",
+          "grammar": {
+            "title": "Ein Problem lösen",
+            "explanation": "lösen часто вживається з Problem, Aufgabe або Konflikt. У відповідях на співбесіді корисна конструкція: Ich habe ... gelöst, indem ich ...",
+            "examples": [
+              { "de": "Ich habe das Problem gelöst, indem ich die Ursache analysiert habe.", "uk": "Я вирішив проблему, проаналізувавши її причину." }
+            ]
+          },
+          "examples": [
+            { "de": "Zuerst analysiere ich das Problem genau.", "uk": "Спочатку я ретельно аналізую проблему." },
+            { "de": "Danach suche ich nach einer einfachen und zuverlässigen Lösung.", "uk": "Після цього я шукаю просте й надійне рішення." },
+            { "de": "Wir konnten den Fehler noch am selben Tag lösen.", "uk": "Ми змогли вирішити помилку того ж дня." },
+            { "de": "Ich löse technische Probleme gerne gemeinsam mit anderen.", "uk": "Я охоче вирішую технічні проблеми разом з іншими." },
+            { "de": "Die Lösung hat die Antwortzeit des Systems deutlich verbessert.", "uk": "Рішення суттєво покращило час відповіді системи." }
+          ],
+          "forms": { "present": "löst", "past": "löste", "perfect": "hat gelöst" },
+          "tags": ["interview", "problem-solving", "process"]
+        },
+        {
+          "id": "beitragen",
+          "word": "beitragen",
+          "partOfSpeech": "Verb",
+          "translation": "робити внесок; сприяти",
+          "pronunciation": "ˈbaɪ̯tʁaːɡn̩",
+          "grammar": {
+            "title": "beitragen zu + Dativ",
+            "explanation": "beitragen zu вимагає Dativ: zu einem Projekt, zu einer Lösung або zur Verbesserung.",
+            "examples": [
+              { "de": "Ich möchte mit meiner Erfahrung zum Erfolg des Projekts beitragen.", "uk": "Я хочу своїм досвідом сприяти успіху проєкту." }
+            ]
+          },
+          "examples": [
+            { "de": "Ich kann mit meiner Erfahrung zum Erfolg des Teams beitragen.", "uk": "Я можу своїм досвідом сприяти успіху команди." },
+            { "de": "Jeder Entwickler trägt zur Qualität des Produkts bei.", "uk": "Кожен розробник робить внесок у якість продукту." },
+            { "de": "Die neue Architektur hat zur Stabilität des Systems beigetragen.", "uk": "Нова архітектура сприяла стабільності системи." },
+            { "de": "Ich möchte aktiv zur Verbesserung der Prozesse beitragen.", "uk": "Я хочу активно сприяти покращенню процесів." },
+            { "de": "Gute Kommunikation trägt zu einer erfolgreichen Zusammenarbeit bei.", "uk": "Хороша комунікація сприяє успішній співпраці." }
+          ],
+          "forms": { "present": "trägt bei", "past": "trug bei", "perfect": "hat beigetragen" },
+          "tags": ["interview", "teamwork", "separable-verb", "dative"]
+        },
+        {
+          "id": "zuverlaessig",
+          "word": "zuverlässig",
+          "partOfSpeech": "Adjektiv",
+          "translation": "надійний; відповідальний",
+          "pronunciation": "ˈtsuːfɛɐ̯lɛsɪç",
+          "grammar": {
+            "title": "Adjektiv mit sein und wirken",
+            "explanation": "Після sein прикметник не має закінчення: Ich bin zuverlässig. Перед іменником закінчення залежить від артикля: ein zuverlässiger Kollege.",
+            "examples": [
+              { "de": "Ich bin zuverlässig und halte meine Termine ein.", "uk": "Я надійний і дотримуюся своїх термінів." },
+              { "de": "Wir brauchen eine zuverlässige technische Lösung.", "uk": "Нам потрібне надійне технічне рішення." }
+            ]
+          },
+          "examples": [
+            { "de": "Ich arbeite zuverlässig und strukturiert.", "uk": "Я працюю надійно та структуровано." },
+            { "de": "Für mich ist es wichtig, Absprachen einzuhalten.", "uk": "Для мене важливо дотримуватися домовленостей." },
+            { "de": "Meine Kollegen wissen, dass sie sich auf mich verlassen können.", "uk": "Мої колеги знають, що можуть на мене покластися." },
+            { "de": "Ein zuverlässiger Service muss auch bei hoher Last funktionieren.", "uk": "Надійний сервіс має працювати навіть при високому навантаженні." },
+            { "de": "Ich suche eine zuverlässige und langfristige Zusammenarbeit.", "uk": "Я шукаю надійну та довгострокову співпрацю." }
+          ],
+          "forms": { "comparative": "zuverlässiger", "superlative": "am zuverlässigsten" },
+          "tags": ["interview", "soft-skills", "adjective"]
+        },
+        {
+          "id": "die-zusammenarbeit",
+          "word": "die Zusammenarbeit",
+          "partOfSpeech": "Nomen · feminin",
+          "translation": "співпраця",
+          "pronunciation": "ˈtsuːzamənʔaʁbaɪ̯t",
+          "grammar": {
+            "title": "Zusammenarbeit mit + Dativ",
+            "explanation": "Для опису співпраці використовуємо Zusammenarbeit mit + Dativ: mit dem Team, mit Kunden, mit anderen Abteilungen.",
+            "examples": [
+              { "de": "Die Zusammenarbeit mit dem Produktteam war sehr gut.", "uk": "Співпраця з продуктовою командою була дуже хорошою." }
+            ]
+          },
+          "examples": [
+            { "de": "Eine gute Zusammenarbeit ist für mich sehr wichtig.", "uk": "Хороша співпраця для мене дуже важлива." },
+            { "de": "Ich habe eng mit Designern und Produktmanagern zusammengearbeitet.", "uk": "Я тісно співпрацював із дизайнерами та продуктовими менеджерами." },
+            { "de": "Offene Kommunikation verbessert die Zusammenarbeit.", "uk": "Відкрита комунікація покращує співпрацю." },
+            { "de": "Bei Problemen suche ich zuerst das Gespräch mit dem Team.", "uk": "У разі проблем я спочатку обговорюю їх із командою." },
+            { "de": "Ich kann selbstständig arbeiten, schätze aber auch die Zusammenarbeit.", "uk": "Я можу працювати самостійно, але також ціную співпрацю." }
+          ],
+          "forms": { "singular": "die Zusammenarbeit" },
+          "tags": ["interview", "teamwork", "noun", "prepositions"]
+        },
+        {
+          "id": "verbessern",
+          "word": "verbessern",
+          "partOfSpeech": "Verb",
+          "translation": "покращувати",
+          "pronunciation": "fɛɐ̯ˈbɛsɐn",
+          "grammar": {
+            "title": "verbessern und sich verbessern",
+            "explanation": "verbessern має прямий додаток: die Performance verbessern. sich verbessern означає самому ставати кращим або покращуватися.",
+            "examples": [
+              { "de": "Wir haben die Performance des Services verbessert.", "uk": "Ми покращили продуктивність сервісу." },
+              { "de": "Ich möchte mein Deutsch weiter verbessern.", "uk": "Я хочу й надалі покращувати свою німецьку." }
+            ]
+          },
+          "examples": [
+            { "de": "Ich suche immer nach Möglichkeiten, den Code zu verbessern.", "uk": "Я завжди шукаю можливості покращити код." },
+            { "de": "Durch Code Reviews können wir die Qualität verbessern.", "uk": "Завдяки code review ми можемо покращити якість." },
+            { "de": "Die Antwortzeit hat sich nach der Änderung deutlich verbessert.", "uk": "Після зміни час відповіді суттєво покращився." },
+            { "de": "Ich verbessere meine technischen Kenntnisse regelmäßig.", "uk": "Я регулярно покращую свої технічні знання." },
+            { "de": "Können Sie mir sagen, was ich in dieser Rolle verbessern sollte?", "uk": "Чи можете ви сказати, що я маю покращити в цій ролі?" }
+          ],
+          "forms": { "present": "verbessert", "past": "verbesserte", "perfect": "hat verbessert", "reflexive": "sich verbessern" },
+          "tags": ["interview", "feedback", "performance"]
+        }
+      ]
+    }
+  ]
+}
