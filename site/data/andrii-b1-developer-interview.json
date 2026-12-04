@@ -224,6 +224,29 @@
           ],
           "forms": { "present": "verbessert", "past": "verbesserte", "perfect": "hat verbessert", "reflexive": "sich verbessern" },
           "tags": ["interview", "feedback", "performance"]
+        },
+        {
+          "id": "erklaeren",
+          "word": "erklären",
+          "partOfSpeech": "Verb",
+          "translation": "пояснювати",
+          "pronunciation": "ɛɐ̯ˈklɛːʁən",
+          "grammar": {
+            "title": "etwas erklären und erklären, warum",
+            "explanation": "Після erklären можна назвати об'єкт: eine Lösung erklären. Для причини використовуємо erklären, warum ... або erklären, wie ...",
+            "examples": [
+              { "de": "Ich kann technische Zusammenhänge einfach erklären.", "uk": "Я можу просто пояснювати технічні взаємозв'язки." }
+            ]
+          },
+          "examples": [
+            { "de": "Können Sie bitte erklären, wie Sie dieses Problem gelöst haben?", "uk": "Чи можете ви пояснити, як ви вирішили цю проблему?" },
+            { "de": "Ich erkläre neue Konzepte gerne mit einem konkreten Beispiel.", "uk": "Я охоче пояснюю нові концепції на конкретному прикладі." },
+            { "de": "Im Code Review habe ich meine Entscheidung erklärt.", "uk": "Під час code review я пояснив своє рішення." },
+            { "de": "Ein guter Entwickler kann komplexe Themen verständlich erklären.", "uk": "Хороший розробник може зрозуміло пояснювати складні теми." },
+            { "de": "Ich habe dem Kunden erklärt, warum die Änderung notwendig war.", "uk": "Я пояснив клієнту, чому зміна була необхідною." }
+          ],
+          "forms": { "present": "erklärt", "past": "erklärte", "perfect": "hat erklärt" },
+          "tags": ["interview", "communication", "technical-explanation"]
         }
       ]
     }
